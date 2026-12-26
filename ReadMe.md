@@ -1,5 +1,5 @@
 #  About Me:
- I’m currently working on AI-powered Python/Flask services, integrating Google Gemini and third-party APIs<br> I’m looking to collaborate on AI web apps and full-stack projects using Next.js, Supabase, and Python<br> I’m looking for help with scaling AI applications and contributing to open source<br> I’m currently learning advanced LLM integration and system design<br> Ask me about Next.js, React, Flask, Gemini API, web scraping, and Stripe integration<br> Fun fact: I built a tool that compares shoes from 6 retailers, so you don’t need 6 open tabs
+ I’m currently working on AI-powered Python/Flask services, integrating Google Gemini and third-party APIs<br> I’m looking to collaborate on AI web apps and full-stack projects using Next.js, Supabase, and Python<br> I’m looking for help with scaling AI applications and contributing to open source<br> I’m currently learning advanced LLM integration and system design<br> Ask me about Next.js, React, Flask, Gemini API, web scraping, and Stripe integration<br> 
 
 
 ## 🌐 Socials:
